@@ -221,7 +221,7 @@ AI accelerated learning and execution, but **did not replace design intent or de
 
 ## Related Work
 
-* **Between Prompts and Art** — Generative AI Art Study
+* [**Between Prompts and Art**](https://github.com/HeleenaRobert/between-prompts-and-art) — Generative AI Art Study
   *(Companion repository documenting generative artwork methodology)*
 
 ---
@@ -244,3 +244,4 @@ All content is © the author.
 Unauthorized reproduction is prohibited.
 
 ---
+
